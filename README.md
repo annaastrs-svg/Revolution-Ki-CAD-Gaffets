@@ -14,6 +14,9 @@ SMD Version
 # Esquematic 
 
 #PCB 
+<img width="1312" height="872" alt="Captura de pantalla 2026-12-14 035007" src="https://github.com/user-attachments/assets/0e4ebfc0-da3f-4ff8-a64d-da4201e82511" />
+
+<img width="1195" height="712" alt="Captura de pantalla 2026-12-14 035024" src="https://github.com/user-attachments/assets/bed5e6cc-a8ab-47d6-ba67-c36e23e74759" />
 
 Inteligen Version
 --
