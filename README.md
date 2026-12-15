@@ -12,11 +12,13 @@ SMD Version
 ----
 
 # Esquematic 
-
+<img width="777" height="503" alt="image" src="https://github.com/user-attachments/assets/1372ef37-c91f-46de-a07b-896f2f498b7a" />
+jej easy 
 #PCB 
-<img width="1312" height="872" alt="Captura de pantalla 2026-12-14 035007" src="https://github.com/user-attachments/assets/0e4ebfc0-da3f-4ff8-a64d-da4201e82511" />
+<img width="1213" height="877" alt="Captura de pantalla 2026-12-14 220255" src="https://github.com/user-attachments/assets/503d186e-a92b-4134-b5f0-3e8a2850b5b5" />
+<img width="1103" height="766" alt="image" src="https://github.com/user-attachments/assets/5ea5b127-4970-4837-aa0d-2a357bb99c7a" />
 
-<img width="1195" height="712" alt="Captura de pantalla 2026-12-14 035024" src="https://github.com/user-attachments/assets/bed5e6cc-a8ab-47d6-ba67-c36e23e74759" />
+
 
 Inteligen Version
 --
